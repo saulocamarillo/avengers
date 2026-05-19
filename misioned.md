@@ -1,0 +1,2 @@
+#misions
+* destroys soule stone
