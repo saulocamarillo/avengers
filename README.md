@@ -1,6 +1,20 @@
-# Avengers
+# Git branching practice
 
-El cuartel general de los Avengers para aprender Git y GitHub
+This repository contains basic Git branching practice and exercise  practice 
 
-## Nota
-Toda la información aquí utilizada sale de Wikipedia y Marvel.com
+## Topic covered
+
+-  Creating branches
+- Switching between branches
+- Merging branches
+- Basic git workflow
+
+## Commands used
+- bash
+- git branch
+- git checkout -b
+- git merge
+- git commit 
+- git status 
+- git pull
+- git push
